@@ -52,7 +52,7 @@
     "pino": "^9.14.0",
     "pino-pretty": "^13.1.2",
     "pkijs": "^3.4.1",
-    "playwright": "1.56.1",
+    "playwright": "1.65.0",
     "postcss": "^8.5.19",
     "postcss-selector-parser": "^7.1.6",
     "react": "^19.2.7",
@@ -64,7 +64,7 @@
     "zod-to-json-schema": "^3.25.1"
   },
   "devDependencies": {
-    "@playwright/browser-chromium": "1.56.1",
+    "@playwright/browser-chromium": "1.65.0",
     "@types/luxon": "^3.7.1",
     "@types/pg": "^8.15.6",
     "vitest": "^4.0.18"
